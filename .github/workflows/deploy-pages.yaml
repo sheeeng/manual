@@ -211,7 +211,7 @@ jobs:
       - name: Bypass Jekyll Processing
         run: |
           touch public/.nojekyll
-      - uses: actions/upload-pages-artifact@v5.0.0
+      - uses: actions/upload-pages-artifact@v5.0.1
         with:
           path: public/
       - uses: actions/deploy-pages@v5.0.1
